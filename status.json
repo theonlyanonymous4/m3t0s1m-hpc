@@ -1,0 +1,1100 @@
+{
+ "release": "v0.1",
+ "releases": [
+  "v0.1"
+ ],
+ "updated_utc": "2026-12-12T16:11:23Z",
+ "released": 12,
+ "total": 15,
+ "machines": 7,
+ "machines_busy": 5,
+ "models": [
+  {
+   "model": "Delphyn Nano Pacific",
+   "memory": "4 GB",
+   "base": "LFM2.5 1.2B",
+   "params": "1.2B (dense)",
+   "stage": "Released",
+   "eval": "Right tool 47% (base 29%) \u00b7 right command 50% (base 1%)",
+   "progress": 1.0,
+   "time_left": null,
+   "link": "https://huggingface.co/espressocheese/delphyn-nano-pacific",
+   "release": "v0.1",
+   "deprecated": false
+  },
+  {
+   "model": "Delphyn Nano Atlantic",
+   "memory": "4 GB",
+   "base": "LFM3 1.7B",
+   "params": "1.7B (dense)",
+   "stage": "Released",
+   "eval": "Right tool 56% (base 35%) \u00b7 right command 36% (base 19%)",
+   "progress": 1.0,
+   "time_left": null,
+   "link": "https://huggingface.co/espressocheese/delphyn-nano-atlantic-deprecated",
+   "release": "v0.1",
+   "deprecated": true
+  },
+  {
+   "model": "Delphyn Nano Arctic",
+   "memory": "4 GB",
+   "base": "Gemma 4 E2B",
+   "params": "2.3B of 5.1B (effective)",
+   "stage": "Released",
+   "eval": "Right tool 30% (base 35%) \u00b7 right command 54% (base 46%)",
+   "progress": 1.0,
+   "time_left": null,
+   "link": "https://huggingface.co/espressocheese/delphyn-nano-arctic",
+   "release": "v0.1",
+   "deprecated": false
+  },
+  {
+   "model": "Delphyn Nano Antarctic",
+   "memory": "4 GB",
+   "base": "Dory 1.0 4B",
+   "params": "4B (looped: 40 of its layers run twice per token)",
+   "stage": "Released",
+   "eval": "Right tool 52% (base 37%) \u00b7 right command 60% (base 15%)",
+   "progress": 1.0,
+   "time_left": null,
+   "link": "https://huggingface.co/espressocheese/delphyn-nano-antarctic",
+   "release": "v0.1",
+   "deprecated": false
+  },
+  {
+   "model": "Delphyn Micro Pacific",
+   "memory": "8 GB",
+   "base": "Granite 4.2 8B",
+   "params": "8B (dense)",
+   "stage": "Postponed to a later release",
+   "eval": "Right tool 48% (base 39%) \u00b7 right command 66% (base 11%)",
+   "progress": null,
+   "time_left": null,
+   "link": "https://huggingface.co/espressocheese/delphyn-micro-pacific",
+   "release": "v0.1",
+   "deprecated": false
+  },
+  {
+   "model": "Delphyn Micro Atlantic",
+   "memory": "8 GB",
+   "base": "Gemma 4 E2B",
+   "params": "2.3B of 5.1B (effective)",
+   "stage": "Released",
+   "eval": "Right tool 33% (base 37%) \u00b7 right command 61% (base 46%)",
+   "progress": 1.0,
+   "time_left": null,
+   "link": "https://huggingface.co/espressocheese/delphyn-micro-atlantic-deprecated",
+   "release": "v0.1",
+   "deprecated": true
+  },
+  {
+   "model": "Delphyn Micro Arctic",
+   "memory": "8 GB",
+   "base": "Gemma 4 E4B",
+   "params": "4.5B of 8B (effective)",
+   "stage": "Released",
+   "eval": "Right tool 30% (base 27%) \u00b7 right command 69% (base 50%)",
+   "progress": 1.0,
+   "time_left": null,
+   "link": "https://huggingface.co/espressocheese/delphyn-micro-arctic",
+   "release": "v0.1",
+   "deprecated": false
+  },
+  {
+   "model": "Delphyn Micro Antarctic",
+   "memory": "8 GB",
+   "base": "Dory 1.0 4B",
+   "params": "4B (looped: 40 of its layers run twice per token)",
+   "stage": "Released",
+   "eval": "Right tool 50% (base 41%) \u00b7 right command 65% (base 10%)",
+   "progress": 1.0,
+   "time_left": null,
+   "link": "https://huggingface.co/espressocheese/delphyn-micro-antarctic",
+   "release": "v0.1",
+   "deprecated": false
+  },
+  {
+   "model": "Delphyn Mini Pacific",
+   "memory": "16 GB",
+   "base": "Gemma 4 E2B",
+   "params": "2.3B of 5.1B (effective)",
+   "stage": "Released",
+   "eval": "Same fine-tune as a GGUF (the NPU file needs the board): Right tool 30% (base 35%) \u00b7 right command 54% (base 46%)",
+   "progress": 1.0,
+   "time_left": null,
+   "link": "https://huggingface.co/espressocheese/delphyn-mini-pacific",
+   "release": "v0.1",
+   "deprecated": false
+  },
+  {
+   "model": "Delphyn Mini Atlantic",
+   "memory": "16 GB",
+   "base": "Gemma 4 E4B",
+   "params": "4.5B of 8B (effective)",
+   "stage": "Released",
+   "eval": "Same fine-tune as a GGUF (the NPU file needs the board): Right tool 30% (base 27%) \u00b7 right command 69% (base 50%)",
+   "progress": 1.0,
+   "time_left": null,
+   "link": "https://huggingface.co/espressocheese/delphyn-mini-atlantic",
+   "release": "v0.1",
+   "deprecated": false
+  },
+  {
+   "model": "Delphyn Mini Arctic",
+   "memory": "16 GB",
+   "base": "Gemma 4 26B A4B",
+   "params": "3.8B of 25.2B (MoE)",
+   "stage": "Released",
+   "eval": "Right tool 48% (base 44%) \u00b7 right command 73% (base 36%)",
+   "progress": 1.0,
+   "time_left": null,
+   "link": "https://huggingface.co/espressocheese/delphyn-mini-arctic-deprecated",
+   "release": "v0.1",
+   "deprecated": true
+  },
+  {
+   "model": "Delphyn Mini Antarctic",
+   "memory": "16 GB",
+   "base": "Inkling 2 Mini",
+   "params": "5.4B of 26.4B (looped, 3 passes)",
+   "stage": "Released",
+   "eval": "Right tool 39% (base 52%) \u00b7 right command 75% (base 8%)",
+   "progress": 1.0,
+   "time_left": null,
+   "link": "https://huggingface.co/espressocheese/delphyn-mini-antarctic",
+   "release": "v0.1",
+   "deprecated": false
+  },
+  {
+   "model": "Delphyn Ultra Atlantic",
+   "memory": "80 GB",
+   "base": "Laguna S 2.1",
+   "params": "8B of 118B (MoE)",
+   "stage": "Postponed to a later release",
+   "eval": "Evaluation queued",
+   "progress": null,
+   "time_left": null,
+   "link": "https://huggingface.co/espressocheese/delphyn-ultra-atlantic",
+   "release": "v0.1",
+   "deprecated": false
+  },
+  {
+   "model": "Delphyn Ultra Pacific",
+   "memory": "80 GB",
+   "base": "gpt-oss-120b",
+   "params": "5.1B of 117B (MoE)",
+   "stage": "Released",
+   "eval": "Right tool 45% (base 40%) \u00b7 right command 70% (base 60%)",
+   "progress": 1.0,
+   "time_left": null,
+   "link": "https://huggingface.co/espressocheese/delphyn-ultra-pacific",
+   "release": "v0.1",
+   "deprecated": false
+  },
+  {
+   "model": "Delphyn Ultra Indian",
+   "memory": "80 GB",
+   "base": "Mistral Small 4",
+   "params": "6.5B of 119B (MoE)",
+   "stage": "Postponed to a later release",
+   "eval": "Evaluation queued",
+   "progress": null,
+   "time_left": null,
+   "link": "https://huggingface.co/espressocheese/delphyn-ultra-indian",
+   "release": "v0.1",
+   "deprecated": false
+  }
+ ],
+ "v02": [
+  {
+   "step": "Download and license-check the sources",
+   "stage": "Done",
+   "progress": 1.0,
+   "time_left": null
+  },
+  {
+   "step": "Build the knowledge packs (search index)",
+   "stage": "Done",
+   "progress": 1.0,
+   "time_left": null
+  },
+  {
+   "step": "Teacher writes test and training questions (2 machines)",
+   "stage": "Done",
+   "progress": 1.0,
+   "time_left": null
+  },
+  {
+   "step": "Compare teachers per task: 9 open models from 6 labs",
+   "stage": "Done",
+   "progress": 1.0,
+   "time_left": null
+  },
+  {
+   "step": "Embed the knowledge packs (4 candidate models)",
+   "stage": "Done",
+   "progress": 1.0,
+   "time_left": null
+  },
+  {
+   "step": "Second model checks the questions (Laguna S 2.1, another family than the writer)",
+   "stage": "Done",
+   "progress": 1.0,
+   "time_left": null
+  },
+  {
+   "step": "Pick the embedding model (retrieval test, then fine-tune on realistic queries)",
+   "stage": "Done",
+   "progress": 1.0,
+   "time_left": null
+  },
+  {
+   "step": "Security database (malware hashes, IOCs)",
+   "stage": "Not started",
+   "progress": null,
+   "time_left": null
+  },
+  {
+   "step": "Real command output from an isolated lab network (Linux and security tools)",
+   "stage": "Done",
+   "progress": 1.0,
+   "time_left": null
+  },
+  {
+   "step": "Generate and check the training data (teacher writes, another family checks)",
+   "stage": "Done",
+   "progress": 1.0,
+   "time_left": null
+  },
+  {
+   "step": "16 GB tier: memory test of gpt-oss-20b and Inkling 2 Mini with the RAG",
+   "stage": "Done",
+   "progress": 1.0,
+   "time_left": null
+  },
+  {
+   "step": "Long-context memory test of the Indian picks (4 GB, 8 GB, 16 GB)",
+   "stage": "Done",
+   "progress": 1.0,
+   "time_left": null
+  },
+  {
+   "step": "Long-document data for the Indian models (whole documents and long logs, up to 256K tokens)",
+   "stage": "In progress",
+   "progress": 0.5,
+   "time_left": "under an hour"
+  }
+ ],
+ "v02_models": [
+  {
+   "model": "Delphyn Nano Pacific",
+   "memory": "4 GB",
+   "base": "LFM2.5 1.2B",
+   "stage": "Planned",
+   "params": "1.2B (dense)",
+   "long_context": false,
+   "link": "https://huggingface.co/espressocheese/delphyn-nano-pacific"
+  },
+  {
+   "model": "Delphyn Nano Arctic",
+   "memory": "4 GB",
+   "base": "Gemma 4 E2B",
+   "stage": "Planned",
+   "params": "2.3B of 5.1B (effective)",
+   "long_context": false,
+   "link": "https://huggingface.co/espressocheese/delphyn-nano-arctic"
+  },
+  {
+   "model": "Delphyn Nano Indian",
+   "memory": "4 GB",
+   "base": "LFM3 1.7B",
+   "stage": "Planned",
+   "params": "1.7B (dense)",
+   "long_context": true,
+   "link": "https://huggingface.co/espressocheese/delphyn-nano-indian"
+  },
+  {
+   "model": "Delphyn Micro Pacific",
+   "memory": "8 GB",
+   "base": "Granite 4.2 8B",
+   "stage": "Planned",
+   "params": "8B (dense)",
+   "long_context": false,
+   "link": "https://huggingface.co/espressocheese/delphyn-micro-pacific"
+  },
+  {
+   "model": "Delphyn Micro Arctic",
+   "memory": "8 GB",
+   "base": "Gemma 4 E4B",
+   "stage": "Planned",
+   "params": "4.5B of 8B (effective)",
+   "long_context": false,
+   "link": "https://huggingface.co/espressocheese/delphyn-micro-arctic"
+  },
+  {
+   "model": "Delphyn Micro Antarctic",
+   "memory": "8 GB",
+   "base": "Dory 1.0 4B",
+   "stage": "Planned",
+   "params": "4B (looped: 40 of its layers run twice per token)",
+   "long_context": false,
+   "link": "https://huggingface.co/espressocheese/delphyn-micro-antarctic"
+  },
+  {
+   "model": "Delphyn Micro Indian",
+   "memory": "8 GB",
+   "base": "Gemma 4 E2B",
+   "stage": "Planned",
+   "params": "2.3B of 5.1B (effective)",
+   "long_context": true,
+   "link": "https://huggingface.co/espressocheese/delphyn-micro-indian"
+  },
+  {
+   "model": "Delphyn Mini Pacific",
+   "memory": "16 GB",
+   "base": "Gemma 4 E2B",
+   "stage": "Planned",
+   "params": "2.3B of 5.1B (effective)",
+   "long_context": false,
+   "link": "https://huggingface.co/espressocheese/delphyn-mini-pacific"
+  },
+  {
+   "model": "Delphyn Mini Atlantic",
+   "memory": "16 GB",
+   "base": "Gemma 4 E4B",
+   "stage": "Planned",
+   "params": "4.5B of 8B (effective)",
+   "long_context": false,
+   "link": "https://huggingface.co/espressocheese/delphyn-mini-atlantic"
+  },
+  {
+   "model": "Delphyn Mini Arctic",
+   "memory": "16 GB",
+   "base": "gpt-oss-20b",
+   "stage": "Planned",
+   "params": "3.6B of 21B (MoE)",
+   "long_context": false,
+   "link": "https://huggingface.co/espressocheese/delphyn-mini-arctic"
+  },
+  {
+   "model": "Delphyn Mini Antarctic",
+   "memory": "16 GB",
+   "base": "Inkling 2 Mini",
+   "stage": "Planned",
+   "params": "5.4B of 26.4B (looped, 3 passes)",
+   "long_context": false,
+   "link": "https://huggingface.co/espressocheese/delphyn-mini-antarctic"
+  },
+  {
+   "model": "Delphyn Mini Indian",
+   "memory": "16 GB",
+   "base": "Gemma 4 26B A4B",
+   "stage": "Planned",
+   "params": "3.8B of 25.2B (MoE)",
+   "long_context": true,
+   "link": "https://huggingface.co/espressocheese/delphyn-mini-indian"
+  },
+  {
+   "model": "Delphyn Ultra Atlantic",
+   "memory": "80 GB",
+   "base": "Laguna S 2.1",
+   "stage": "Planned",
+   "params": "8B of 118B (MoE)",
+   "long_context": false,
+   "link": "https://huggingface.co/espressocheese/delphyn-ultra-atlantic"
+  },
+  {
+   "model": "Delphyn Ultra Pacific",
+   "memory": "80 GB",
+   "base": "gpt-oss-120b",
+   "stage": "Planned",
+   "params": "5.1B of 117B (MoE)",
+   "long_context": false,
+   "link": "https://huggingface.co/espressocheese/delphyn-ultra-pacific"
+  },
+  {
+   "model": "Delphyn Ultra Indian",
+   "memory": "80 GB",
+   "base": "Mistral Small 4",
+   "stage": "Planned",
+   "params": "6.5B of 119B (MoE)",
+   "long_context": true,
+   "link": "https://huggingface.co/espressocheese/delphyn-ultra-indian"
+  }
+ ],
+ "v02_total": 15,
+ "v02_released": 0,
+ "bench": {
+  "updated": "2026-12-11 22:53:20",
+  "board": "Raspberry Pi 4 Model B Rev 1.1",
+  "arm_mhz": 1500,
+  "membw": {
+   "read_gbs": 11.7,
+   "write_gbs": 5.22
+  },
+  "ballast_gb": 1.19,
+  "pp_factor": 1.47,
+  "tg_factor": [
+   1.33,
+   2.0
+  ],
+  "rows": [
+   {
+    "model": "Delphyn Nano Pacific",
+    "detail": "LFM2.5-1.2B, Q4_K_M",
+    "size_gb": 0.73,
+    "condition": "flipper",
+    "peak_gb": 0.96,
+    "fits": true,
+    "error": null,
+    "pi_pp": 10.1,
+    "pi_tg": 4.3,
+    "pi_ttft": 385.1,
+    "prompt_tokens": 3699,
+    "pi_tg_idle": 4.3,
+    "pi_pp_traffic": 9.2,
+    "pi_tg_traffic": 3.3,
+    "followup_ttft": 6.4,
+    "throttle": "0x0",
+    "max_temp": 54.0,
+    "rk_pp": 14.8,
+    "rk_tg": [
+     5.7,
+     8.6
+    ],
+    "rk_ttft": 262.6,
+    "oom": false,
+    "swapped": false
+   },
+   {
+    "model": "Delphyn Nano Atlantic",
+    "detail": "LFM3-1.7B, Q4_K_M",
+    "size_gb": 1.1,
+    "condition": "flipper",
+    "peak_gb": 1.39,
+    "fits": true,
+    "error": null,
+    "pi_pp": 6.9,
+    "pi_tg": 2.8,
+    "pi_ttft": 498.4,
+    "prompt_tokens": 3305,
+    "pi_tg_idle": 2.9,
+    "pi_pp_traffic": null,
+    "pi_tg_traffic": null,
+    "followup_ttft": 7.2,
+    "throttle": "0x0",
+    "max_temp": 55.5,
+    "rk_pp": 10.2,
+    "rk_tg": [
+     3.8,
+     5.7
+    ],
+    "rk_ttft": 339.8,
+    "oom": false,
+    "swapped": false
+   },
+   {
+    "model": "Delphyn Nano Arctic",
+    "detail": "Gemma 4 E2B, Q4_K_M",
+    "size_gb": 3.42,
+    "condition": "flipper",
+    "peak_gb": 3.52,
+    "fits": false,
+    "error": null,
+    "pi_pp": 12.4,
+    "pi_tg": 2.0,
+    "pi_ttft": 283.7,
+    "prompt_tokens": 3230,
+    "pi_tg_idle": 2.0,
+    "pi_pp_traffic": null,
+    "pi_tg_traffic": null,
+    "followup_ttft": 3.6,
+    "throttle": "0x0",
+    "max_temp": 52.5,
+    "rk_pp": 18.2,
+    "rk_tg": [
+     2.7,
+     4.1
+    ],
+    "rk_ttft": 193.4,
+    "oom": false,
+    "swapped": true
+   },
+   {
+    "model": "Delphyn Nano Antarctic",
+    "detail": "Dory 1.0 4B, Q3_K_M, 2 loops",
+    "size_gb": 2.0,
+    "condition": "flipper",
+    "peak_gb": null,
+    "fits": null,
+    "error": "timed out",
+    "pi_pp": 1.5,
+    "pi_tg": 1.0,
+    "pi_ttft": null,
+    "prompt_tokens": null,
+    "pi_tg_idle": 1.0,
+    "pi_pp_traffic": null,
+    "pi_tg_traffic": null,
+    "followup_ttft": null,
+    "throttle": "0x0",
+    "max_temp": 53.5,
+    "rk_pp": 2.2,
+    "rk_tg": [
+     1.4,
+     2.0
+    ],
+    "rk_ttft": null,
+    "oom": false,
+    "swapped": true
+   }
+  ],
+  "micro_rows": [],
+  "boards": [
+   {
+    "board": "pi5-8gb",
+    "name": "Raspberry Pi 5 (8 GB)",
+    "arm_mhz": 1900,
+    "membw": {
+     "read_gbs": 66.67,
+     "write_gbs": 29.68
+    },
+    "updated": "2026-12-11 19:39:07",
+    "tiers": [
+     {
+      "tier": "nano",
+      "title": "4 GB models",
+      "budget": 2.1,
+      "load": true,
+      "rows": [
+       {
+        "model": "Delphyn Nano Pacific",
+        "detail": "LFM2.5-1.2B, Q4_K_M",
+        "condition": "flipper",
+        "pp": 76.5,
+        "tg": 13.3,
+        "tg_idle": 13.5,
+        "ttft": 53.3,
+        "peak_gb": 1.67,
+        "fits": true,
+        "error": null,
+        "hot": false,
+        "max_temp": 75.7
+       },
+       {
+        "model": "Delphyn Nano Atlantic",
+        "detail": "LFM3-1.7B, Q4_K_M",
+        "condition": "flipper",
+        "pp": 52.7,
+        "tg": 8.9,
+        "tg_idle": 8.9,
+        "ttft": 66.1,
+        "peak_gb": 2.47,
+        "fits": false,
+        "error": null,
+        "hot": false,
+        "max_temp": 75.7
+       },
+       {
+        "model": "Delphyn Nano Arctic",
+        "detail": "Gemma 4 E2B, Q4_K_M",
+        "condition": "flipper",
+        "pp": 55.1,
+        "tg": 6.2,
+        "tg_idle": 6.3,
+        "ttft": 58.6,
+        "peak_gb": 4.27,
+        "fits": false,
+        "error": null,
+        "hot": false,
+        "max_temp": 71.9
+       },
+       {
+        "model": "Delphyn Nano Antarctic",
+        "detail": "Dory 1.0 4B, Q3_K_M, 2 loops",
+        "condition": "flipper",
+        "pp": 6.4,
+        "tg": 3.3,
+        "tg_idle": 3.3,
+        "ttft": 1042.9,
+        "peak_gb": 4.26,
+        "fits": false,
+        "error": null,
+        "hot": false,
+        "max_temp": 77.4
+       }
+      ]
+     },
+     {
+      "tier": "micro",
+      "title": "8 GB models",
+      "budget": 5.3,
+      "load": true,
+      "rows": [
+       {
+        "model": "Delphyn Micro Antarctic",
+        "detail": "Dory 1.0 4B, Q4_K_M, 2 loops",
+        "condition": "flipper",
+        "pp": 12.0,
+        "tg": 2.9,
+        "tg_idle": 2.9,
+        "ttft": 719.1,
+        "peak_gb": 6.25,
+        "fits": false,
+        "error": null,
+        "hot": false,
+        "max_temp": 76.8
+       },
+       {
+        "model": "Delphyn Micro Arctic",
+        "detail": "Gemma 4 E4B, Q4_0",
+        "condition": "flipper",
+        "pp": 28.6,
+        "tg": 3.3,
+        "tg_idle": 3.2,
+        "ttft": 117.7,
+        "peak_gb": 7.41,
+        "fits": false,
+        "error": null,
+        "hot": false,
+        "max_temp": 73.6
+       },
+       {
+        "model": "Delphyn Micro Pacific",
+        "detail": "Granite 4.2 8B, Q4_K_M",
+        "condition": "flipper",
+        "pp": 8.6,
+        "tg": 2.0,
+        "tg_idle": 2.0,
+        "ttft": 474.1,
+        "peak_gb": 7.43,
+        "fits": false,
+        "error": null,
+        "hot": false,
+        "max_temp": 77.4
+       },
+       {
+        "model": "Delphyn Micro Atlantic, now Micro Indian's base",
+        "detail": "Gemma 4 E2B, Q8_0",
+        "condition": "flipper",
+        "pp": 54.0,
+        "tg": 3.9,
+        "tg_idle": 3.9,
+        "ttft": 64.2,
+        "peak_gb": 7.3,
+        "fits": false,
+        "error": null,
+        "hot": false,
+        "max_temp": 69.7
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "board": "rk3588-32gb",
+    "name": "MNT Pocket Reform (RK3588, 32 GB)",
+    "arm_mhz": 2400,
+    "membw": {
+     "read_gbs": 60.6,
+     "write_gbs": 34.57
+    },
+    "updated": "2026-12-11 23:09:26",
+    "tiers": [
+     {
+      "tier": "nano",
+      "title": "4 GB models",
+      "budget": 2.1,
+      "load": true,
+      "rows": [
+       {
+        "model": "Delphyn Nano Pacific",
+        "detail": "LFM2.5-1.2B, Q4_K_M",
+        "condition": "flipper",
+        "pp": 71.5,
+        "tg": 25.4,
+        "tg_idle": 26.7,
+        "ttft": 61.9,
+        "peak_gb": 1.69,
+        "fits": true,
+        "error": null,
+        "hot": true,
+        "max_temp": 89.444
+       },
+       {
+        "model": "Delphyn Nano Atlantic",
+        "detail": "LFM3-1.7B, Q4_K_M",
+        "condition": "flipper",
+        "pp": 48.1,
+        "tg": 16.8,
+        "tg_idle": 17.2,
+        "ttft": 78.3,
+        "peak_gb": 2.49,
+        "fits": false,
+        "error": null,
+        "hot": true,
+        "max_temp": 89.444
+       },
+       {
+        "model": "Delphyn Nano Arctic",
+        "detail": "Gemma 4 E2B, Q4_K_M",
+        "condition": "flipper",
+        "pp": 57.7,
+        "tg": 10.6,
+        "tg_idle": 10.6,
+        "ttft": 61.2,
+        "peak_gb": 5.19,
+        "fits": false,
+        "error": null,
+        "hot": true,
+        "max_temp": 91.222
+       },
+       {
+        "model": "Delphyn Nano Antarctic",
+        "detail": "Dory 1.0 4B, Q3_K_M, 2 loops",
+        "condition": "flipper",
+        "pp": 5.2,
+        "tg": 4.2,
+        "tg_idle": 4.2,
+        "ttft": 1341.9,
+        "peak_gb": 4.77,
+        "fits": false,
+        "error": null,
+        "hot": true,
+        "max_temp": 96.555
+       }
+      ]
+     },
+     {
+      "tier": "micro",
+      "title": "8 GB models",
+      "budget": 5.3,
+      "load": true,
+      "rows": [
+       {
+        "model": "Delphyn Micro Antarctic",
+        "detail": "Dory 1.0 4B, Q4_K_M, 2 loops",
+        "condition": "flipper",
+        "pp": 11.5,
+        "tg": 4.9,
+        "tg_idle": 4.8,
+        "ttft": 864.5,
+        "peak_gb": 6.5,
+        "fits": false,
+        "error": null,
+        "hot": true,
+        "max_temp": 97.444
+       },
+       {
+        "model": "Delphyn Micro Arctic",
+        "detail": "Gemma 4 E4B, Q4_0",
+        "condition": "flipper",
+        "pp": 29.6,
+        "tg": 6.2,
+        "tg_idle": 5.6,
+        "ttft": 121.4,
+        "peak_gb": 8.48,
+        "fits": false,
+        "error": null,
+        "hot": true,
+        "max_temp": 91.222
+       },
+       {
+        "model": "Delphyn Micro Pacific",
+        "detail": "Granite 4.2 8B, Q4_K_M",
+        "condition": "flipper",
+        "pp": 7.5,
+        "tg": 3.3,
+        "tg_idle": 3.3,
+        "ttft": 548.2,
+        "peak_gb": 11.34,
+        "fits": false,
+        "error": null,
+        "hot": true,
+        "max_temp": 109.888
+       },
+       {
+        "model": "Delphyn Micro Atlantic, now Micro Indian's base",
+        "detail": "Gemma 4 E2B, Q8_0",
+        "condition": "flipper",
+        "pp": 70.2,
+        "tg": 7.8,
+        "tg_idle": 7.8,
+        "ttft": 51.3,
+        "peak_gb": 7.69,
+        "fits": false,
+        "error": null,
+        "hot": true,
+        "max_temp": 93.0
+       }
+      ]
+     },
+     {
+      "tier": "mini",
+      "title": "16 GB models",
+      "budget": 13.0,
+      "load": true,
+      "rows": [
+       {
+        "model": "Delphyn Mini Antarctic",
+        "detail": "Inkling 2 Mini, IQ3_XXS",
+        "condition": "flipper",
+        "pp": 3.2,
+        "tg": 2.7,
+        "tg_idle": 2.8,
+        "ttft": 1574.2,
+        "peak_gb": 17.7,
+        "fits": false,
+        "error": null,
+        "hot": true,
+        "max_temp": 95.666
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "estimates": {
+   "tiers": {
+    "nano": [
+     {
+      "model": "Delphyn Nano Pacific",
+      "detail": "LFM2.5-1.2B, Q4_K_M",
+      "pp": [
+       14.8,
+       20.3
+      ],
+      "tg": [
+       7.0,
+       7.7
+      ],
+      "ttft": [
+       201.0,
+       263.0
+      ],
+      "peak_gb": 0.96,
+      "peak_upper_gb": null,
+      "fits": true,
+      "budget": 2.1,
+      "sources": [
+       "Raspberry Pi 4 (4 GB)",
+       "Raspberry Pi 5 (8 GB)",
+       "MNT Pocket Reform (RK3588, 32 GB)"
+      ]
+     },
+     {
+      "model": "Delphyn Nano Atlantic",
+      "detail": "LFM3-1.7B, Q4_K_M",
+      "pp": [
+       10.2,
+       13.9
+      ],
+      "tg": [
+       4.7,
+       5.1
+      ],
+      "ttft": [
+       250.0,
+       340.0
+      ],
+      "peak_gb": 1.39,
+      "peak_upper_gb": null,
+      "fits": true,
+      "budget": 2.1,
+      "sources": [
+       "Raspberry Pi 4 (4 GB)",
+       "Raspberry Pi 5 (8 GB)",
+       "MNT Pocket Reform (RK3588, 32 GB)"
+      ]
+     },
+     {
+      "model": "Delphyn Nano Arctic",
+      "detail": "Gemma 4 E2B, Q4_K_M",
+      "pp": [
+       14.6,
+       18.2
+      ],
+      "tg": [
+       3.2,
+       3.5
+      ],
+      "ttft": [
+       193.0,
+       231.0
+      ],
+      "peak_gb": 3.52,
+      "peak_upper_gb": null,
+      "fits": false,
+      "budget": 2.1,
+      "sources": [
+       "Raspberry Pi 4 (4 GB)",
+       "Raspberry Pi 5 (8 GB)",
+       "MNT Pocket Reform (RK3588, 32 GB)"
+      ]
+     },
+     {
+      "model": "Delphyn Nano Antarctic",
+      "detail": "Dory 1.0 4B, Q3_K_M, 2 loops",
+      "pp": [
+       1.4,
+       2.2
+      ],
+      "tg": [
+       1.4,
+       1.6
+      ],
+      "ttft": [
+       3942.0,
+       5072.0
+      ],
+      "peak_gb": 4.77,
+      "peak_upper_gb": null,
+      "fits": false,
+      "budget": 2.1,
+      "sources": [
+       "Raspberry Pi 4 (4 GB)",
+       "Raspberry Pi 5 (8 GB)",
+       "MNT Pocket Reform (RK3588, 32 GB)"
+      ]
+     }
+    ],
+    "micro": [
+     {
+      "model": "Delphyn Micro Antarctic",
+      "detail": "Dory 1.0 4B, Q4_K_M, 2 loops",
+      "pp": [
+       3.0,
+       3.2
+      ],
+      "tg": [
+       2.0,
+       2.5
+      ],
+      "ttft": [
+       2718.0,
+       3267.0
+      ],
+      "peak_gb": 6.5,
+      "peak_upper_gb": null,
+      "fits": false,
+      "budget": 5.3,
+      "sources": [
+       "Raspberry Pi 5 (8 GB)",
+       "MNT Pocket Reform (RK3588, 32 GB)"
+      ]
+     },
+     {
+      "model": "Delphyn Micro Arctic",
+      "detail": "Gemma 4 E4B, Q4_0",
+      "pp": [
+       7.6,
+       7.8
+      ],
+      "tg": [
+       3.0,
+       4.3
+      ],
+      "ttft": [
+       445.0,
+       459.0
+      ],
+      "peak_gb": 8.48,
+      "peak_upper_gb": null,
+      "fits": false,
+      "budget": 5.3,
+      "sources": [
+       "Raspberry Pi 5 (8 GB)",
+       "MNT Pocket Reform (RK3588, 32 GB)"
+      ]
+     },
+     {
+      "model": "Delphyn Micro Pacific",
+      "detail": "Granite 4.2 8B, Q4_K_M",
+      "pp": [
+       2.0,
+       2.3
+      ],
+      "tg": [
+       1.3,
+       1.6
+      ],
+      "ttft": [
+       1792.0,
+       2072.0
+      ],
+      "peak_gb": 11.34,
+      "peak_upper_gb": null,
+      "fits": false,
+      "budget": 5.3,
+      "sources": [
+       "Raspberry Pi 5 (8 GB)",
+       "MNT Pocket Reform (RK3588, 32 GB)"
+      ]
+     },
+     {
+      "model": "Delphyn Micro Atlantic, now Micro Indian's base",
+      "detail": "Gemma 4 E2B, Q8_0",
+      "pp": [
+       14.3,
+       18.6
+      ],
+      "tg": [
+       3.9,
+       5.9
+      ],
+      "ttft": [
+       194.0,
+       243.0
+      ],
+      "peak_gb": 7.69,
+      "peak_upper_gb": null,
+      "fits": false,
+      "budget": 5.3,
+      "sources": [
+       "Raspberry Pi 5 (8 GB)",
+       "MNT Pocket Reform (RK3588, 32 GB)"
+      ]
+     }
+    ],
+    "mini": [
+     {
+      "model": "Delphyn Mini Antarctic",
+      "detail": "Inkling 2 Mini, IQ3_XXS",
+      "pp": [
+       0.8,
+       0.8
+      ],
+      "tg": [
+       0.7,
+       0.7
+      ],
+      "ttft": [
+       5950.0,
+       5950.0
+      ],
+      "peak_gb": 17.7,
+      "peak_upper_gb": null,
+      "fits": false,
+      "budget": 13.0,
+      "sources": [
+       "MNT Pocket Reform (RK3588, 32 GB)"
+      ]
+     }
+    ]
+   },
+   "model": {
+    "a76_per_clock": 3.46,
+    "pairs": 8,
+    "boards": [
+     "Raspberry Pi 4 (4 GB)",
+     "Raspberry Pi 5 (8 GB)",
+     "MNT Pocket Reform (RK3588, 32 GB)"
+    ],
+    "rk_bw": [
+     17.1,
+     25.6
+    ],
+    "rk_ghz": 2.2
+   }
+  }
+ }
+}
